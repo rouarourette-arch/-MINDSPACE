@@ -1,17 +1,14 @@
 """Unit tests for the quiz logic. Run from the project folder:  python -m unittest discover -s tests"""
 import os
 import random
-import sys
 import tempfile
 import unittest
 from datetime import datetime, timedelta
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-
-import engine
-from engine import Attempt, QuizRun
-from quiz_data import QUIZZES, get_quiz
-from storage import HistoryStore
+from frontend.modules.quiz import engine
+from frontend.modules.quiz.engine import Attempt, QuizRun
+from frontend.modules.quiz.quiz_data import QUIZZES, get_quiz
+from frontend.modules.quiz.storage import HistoryStore
 
 
 def play(run, wrong):

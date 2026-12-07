@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from statistics import mean
 from typing import Dict, List, Optional, Tuple
 
-from quiz_data import Quiz, get_quiz
+from .quiz_data import Quiz, get_quiz
 
 
 def percent(correct: int, total: int) -> int:

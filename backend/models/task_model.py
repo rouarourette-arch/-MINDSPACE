@@ -52,3 +52,6 @@ class Task(Base):
         DateTime, server_default=func.now(),
         onupdate=func.now()
     )
+    completed_at: Mapped[DateTime | None] = mapped_column(
+        DateTime, nullable=True, default=None
+    )

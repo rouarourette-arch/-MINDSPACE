@@ -1,0 +1,5 @@
+customtkinter>=6.0.0
+SQLAlchemy>=2.0
+alembic>=1.13
+PyMySQL>=1.1
+python-dotenv>=1.0
